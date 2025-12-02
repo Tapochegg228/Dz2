@@ -1,0 +1,8 @@
+<resources>
+    <dimen name="lazy_column_padding">30dp</dimen>
+    <dimen name="image_loading_size">100dp</dimen>
+    <dimen name="first_loading_padding">16dp</dimen>
+    <dimen name="images_padding">8dp</dimen>
+    <dimen name="error_button_padding">16dp</dimen>
+
+</resources>

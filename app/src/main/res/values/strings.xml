@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DZ2</string>
+    <string name="image_description">"Картинка кошки"</string>
+    <string name="toast_text">"Порядковый номер картинки: "</string>
+    <string name="download_failed">"Ошибка загрузки"</string>
+    <string name="try_again">"Попробовать снова"</string>
+
+
+
+</resources>
